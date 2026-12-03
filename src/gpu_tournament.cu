@@ -48,7 +48,7 @@ bool GpuAvailable() {
 std::string DescribeGpu() {
   cudaDeviceProp prop;
   TTT_CUDA_CHECK(cudaGetDeviceProperties(&prop, 0));
-  char buffer[256];
+  char buffer[768];  // prop.name alone can be 256 bytes.
   std::snprintf(buffer, sizeof(buffer),
                 "%s (compute capability %d.%d, %d SMs, %.1f GiB)", prop.name,
                 prop.major, prop.minor, prop.multiProcessorCount,

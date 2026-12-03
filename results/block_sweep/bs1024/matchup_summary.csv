@@ -1,0 +1,2 @@
+x_player,o_player,games,x_wins,o_wins,draws,x_win_pct,o_win_pct,draw_pct,gpu_kernel_ms,gpu_total_ms,gpu_games_per_sec,cpu_games,cpu_ms,cpu_games_per_sec,speedup_kernel,speedup_total,gpu_matches_cpu,mismatches
+minimax,minimax,200000,19999,10025,169976,9.999,5.013,84.988,7818.442,7818.862,25581,200,156.803,1275,20.06,20.05,1,0

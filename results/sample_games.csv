@@ -1,0 +1,321 @@
+x_player,o_player,game_id,result,moves
+random,random,0,O_wins,1 0 2 6 5 4 7 3
+random,random,1,X_wins,4 0 1 7 6 5 8 3 2
+random,random,2,X_wins,6 7 2 0 4
+random,random,3,O_wins,0 7 8 5 1 4 6 3
+random,random,4,X_wins,5 0 3 1 2 7 6 8 4
+random,random,5,X_wins,5 8 6 3 2 7 0 1 4
+random,random,6,X_wins,8 6 2 0 5
+random,random,7,X_wins,2 3 4 1 8 7 6
+random,random,8,O_wins,0 4 3 1 5 2 8 7
+random,random,9,X_wins,4 0 3 7 1 6 8 2 5
+random,random,10,O_wins,0 6 3 8 1 2 7 4
+random,random,11,X_wins,8 3 6 0 2 5 7
+random,random,12,X_wins,0 5 7 1 8 2 3 4 6
+random,random,13,draw,3 1 5 8 7 4 2 6 0
+random,random,14,X_wins,1 7 3 2 5 8 4
+random,random,15,X_wins,4 6 7 0 1
+random,random,16,X_wins,4 5 2 3 6
+random,random,17,O_wins,5 2 7 4 0 8 3 6
+random,random,18,X_wins,4 8 2 6 7 5 1
+random,random,19,X_wins,8 3 0 6 1 4 5 7 2
+random,heuristic_a,0,draw,6 4 0 3 5 2 8 7 1
+random,heuristic_a,1,O_wins,0 4 2 1 3 7
+random,heuristic_a,2,O_wins,2 4 8 5 1 3
+random,heuristic_a,3,O_wins,8 4 2 5 6 3
+random,heuristic_a,4,O_wins,1 4 6 8 3 0
+random,heuristic_a,5,O_wins,4 8 1 7 0 6
+random,heuristic_a,6,O_wins,5 4 1 6 8 2
+random,heuristic_a,7,O_wins,1 4 7 6 5 2
+random,heuristic_a,8,O_wins,1 4 8 6 0 2
+random,heuristic_a,9,X_wins,2 4 1 8 0
+random,heuristic_a,10,O_wins,6 4 0 3 2 1 7 5
+random,heuristic_a,11,O_wins,7 4 0 6 3 5 1 2
+random,heuristic_a,12,O_wins,5 4 6 0 3 8
+random,heuristic_a,13,O_wins,8 4 2 5 0 3
+random,heuristic_a,14,O_wins,3 4 7 6 5 2
+random,heuristic_a,15,draw,8 4 7 6 2 5 3 0 1
+random,heuristic_a,16,O_wins,0 4 3 6 5 2
+random,heuristic_a,17,O_wins,0 4 1 2 3 6
+random,heuristic_a,18,draw,4 6 3 5 2 0 1 7 8
+random,heuristic_a,19,O_wins,3 4 8 6 5 2
+random,heuristic_b,0,O_wins,1 4 3 5 7 0 6 8
+random,heuristic_b,1,draw,8 7 4 0 3 5 1 6 2
+random,heuristic_b,2,O_wins,8 4 2 5 1 3
+random,heuristic_b,3,O_wins,3 4 0 6 5 2
+random,heuristic_b,4,O_wins,2 4 8 5 3 1 6 7
+random,heuristic_b,5,O_wins,2 4 3 7 8 1
+random,heuristic_b,6,draw,2 4 8 5 3 7 1 0 6
+random,heuristic_b,7,O_wins,3 4 0 6 1 2
+random,heuristic_b,8,draw,4 5 2 6 8 0 3 1 7
+random,heuristic_b,9,O_wins,1 4 0 2 3 6
+random,heuristic_b,10,O_wins,7 4 3 5 1 2 0 8
+random,heuristic_b,11,O_wins,3 4 8 1 2 7
+random,heuristic_b,12,draw,8 4 1 5 3 7 6 0 2
+random,heuristic_b,13,O_wins,3 4 2 1 6 7
+random,heuristic_b,14,O_wins,7 4 3 1 8 6 5 2
+random,heuristic_b,15,O_wins,1 4 2 0 8 5 7 3
+random,heuristic_b,16,O_wins,6 4 5 7 8 1
+random,heuristic_b,17,O_wins,7 4 6 8 5 0
+random,heuristic_b,18,O_wins,5 4 2 8 7 0
+random,heuristic_b,19,draw,8 4 3 5 6 7 1 0 2
+random,minimax,0,O_wins,8 4 1 0 7 6 2 3
+random,minimax,1,draw,4 6 0 8 7 1 3 5 2
+random,minimax,2,O_wins,1 7 4 8 5 6
+random,minimax,3,O_wins,5 1 7 6 4 3 2 0
+random,minimax,4,O_wins,2 4 8 5 6 3
+random,minimax,5,O_wins,7 8 6 5 0 3 4 2
+random,minimax,6,O_wins,2 4 1 0 8 5 6 3
+random,minimax,7,O_wins,2 4 3 1 5 8 6 7
+random,minimax,8,draw,3 5 1 0 2 6 4 7 8
+random,minimax,9,draw,7 8 5 1 4 3 2 6 0
+random,minimax,10,O_wins,8 4 7 1 3 6 0 2
+random,minimax,11,O_wins,6 4 5 7 0 1
+random,minimax,12,draw,4 2 5 3 7 1 0 8 6
+random,minimax,13,O_wins,3 4 7 6 1 2
+random,minimax,14,O_wins,8 4 5 2 6 7 0 1
+random,minimax,15,O_wins,3 6 7 5 1 4 8 2
+random,minimax,16,O_wins,1 0 5 6 8 3
+random,minimax,17,O_wins,1 2 3 8 0 6 5 4
+random,minimax,18,draw,4 2 6 0 1 7 8 3 5
+random,minimax,19,O_wins,7 8 4 3 6 2 0 5
+heuristic_a,random,0,X_wins,4 7 0 3 8
+heuristic_a,random,1,X_wins,4 5 8 7 0
+heuristic_a,random,2,X_wins,4 1 2 5 6
+heuristic_a,random,3,X_wins,4 1 0 8 2 5 6
+heuristic_a,random,4,X_wins,4 8 6 2 5 1 3
+heuristic_a,random,5,X_wins,4 1 8 7 0
+heuristic_a,random,6,O_wins,3 1 4 0 6 2
+heuristic_a,random,7,X_wins,4 8 6 2 5 0 3
+heuristic_a,random,8,X_wins,4 7 6 3 2
+heuristic_a,random,9,X_wins,4 1 8 3 0
+heuristic_a,random,10,X_wins,4 3 0 1 8
+heuristic_a,random,11,X_wins,4 3 6 1 2
+heuristic_a,random,12,X_wins,4 6 8 3 0
+heuristic_a,random,13,draw,4 1 7 6 0 8 2 5 3
+heuristic_a,random,14,draw,4 2 8 0 1 7 6 5 3
+heuristic_a,random,15,X_wins,4 5 0 8 2 1 6
+heuristic_a,random,16,X_wins,4 2 6 3 8 7 0
+heuristic_a,random,17,X_wins,4 0 6 3 2
+heuristic_a,random,18,X_wins,4 8 2 3 6
+heuristic_a,random,19,X_wins,4 7 1 3 0 8 2
+heuristic_a,heuristic_a,0,draw,4 8 6 2 5 3 0 1 7
+heuristic_a,heuristic_a,1,draw,4 6 2 0 3 5 8 1 7
+heuristic_a,heuristic_a,2,draw,4 6 0 8 7 1 2 5 3
+heuristic_a,heuristic_a,3,draw,4 8 0 2 5 3 6 1 7
+heuristic_a,heuristic_a,4,X_wins,8 3 4 0 6 2 7
+heuristic_a,heuristic_a,5,X_wins,4 7 0 8 6 3 2
+heuristic_a,heuristic_a,6,X_wins,4 8 6 2 5 3 7 0 1
+heuristic_a,heuristic_a,7,draw,4 0 2 6 3 5 8 7 1
+heuristic_a,heuristic_a,8,draw,4 0 2 6 3 5 7 1 8
+heuristic_a,heuristic_a,9,draw,4 2 6 0 1 7 8 5 3
+heuristic_a,heuristic_a,10,draw,4 0 2 6 3 5 8 7 1
+heuristic_a,heuristic_a,11,draw,1 4 8 0 2 5 3 6 7
+heuristic_a,heuristic_a,12,draw,4 2 6 8 5 3 0 7 1
+heuristic_a,heuristic_a,13,draw,4 2 8 0 1 7 6 5 3
+heuristic_a,heuristic_a,14,O_wins,4 6 2 0 5 3
+heuristic_a,heuristic_a,15,draw,4 8 6 2 5 3 0 7 1
+heuristic_a,heuristic_a,16,draw,4 8 0 6 7 1 3 5 2
+heuristic_a,heuristic_a,17,draw,4 0 2 6 3 5 8 1 7
+heuristic_a,heuristic_a,18,draw,4 6 2 8 7 1 0 5 3
+heuristic_a,heuristic_a,19,draw,4 1 7 2 0 8 5 3 6
+heuristic_a,heuristic_b,0,X_wins,4 7 0 8 6 2 3
+heuristic_a,heuristic_b,1,draw,4 1 0 8 2 6 7 3 5
+heuristic_a,heuristic_b,2,X_wins,4 5 6 2 8 7 0
+heuristic_a,heuristic_b,3,X_wins,4 5 6 2 8 7 0
+heuristic_a,heuristic_b,4,X_wins,4 5 8 0 6 7 2
+heuristic_a,heuristic_b,5,X_wins,4 3 8 0 6 7 2
+heuristic_a,heuristic_b,6,X_wins,4 1 6 2 0 8 3
+heuristic_a,heuristic_b,7,X_wins,4 3 8 0 6 2 7
+heuristic_a,heuristic_b,8,draw,4 7 6 2 8 0 1 5 3
+heuristic_a,heuristic_b,9,X_wins,4 3 1 7 2 6 0
+heuristic_a,heuristic_b,10,X_wins,4 3 2 6 0 1 8
+heuristic_a,heuristic_b,11,draw,2 4 0 1 7 3 5 8 6
+heuristic_a,heuristic_b,12,X_wins,4 1 8 0 2 6 5
+heuristic_a,heuristic_b,13,X_wins,4 7 6 2 0 3 8
+heuristic_a,heuristic_b,14,X_wins,4 5 0 8 2 1 6
+heuristic_a,heuristic_b,15,O_wins,4 5 6 2 7 8
+heuristic_a,heuristic_b,16,draw,4 5 0 8 2 1 7 6 3
+heuristic_a,heuristic_b,17,X_wins,4 3 2 6 0 8 1
+heuristic_a,heuristic_b,18,X_wins,4 7 6 2 0 3 8
+heuristic_a,heuristic_b,19,X_wins,4 3 6 2 8 0 7
+heuristic_a,minimax,0,draw,4 0 6 2 1 7 8 3 5
+heuristic_a,minimax,1,draw,4 6 2 0 3 5 8 1 7
+heuristic_a,minimax,2,O_wins,4 2 5 3 8 0 1 6
+heuristic_a,minimax,3,draw,4 0 2 6 3 5 8 7 1
+heuristic_a,minimax,4,draw,4 2 8 0 1 7 6 3 5
+heuristic_a,minimax,5,draw,4 2 6 0 1 7 8 3 5
+heuristic_a,minimax,6,draw,4 2 6 0 1 7 8 5 3
+heuristic_a,minimax,7,draw,4 2 6 8 5 3 0 7 1
+heuristic_a,minimax,8,draw,4 8 2 6 7 1 0 3 5
+heuristic_a,minimax,9,draw,4 8 2 6 7 1 0 5 3
+heuristic_a,minimax,10,X_wins,4 6 8 0 3 2 5
+heuristic_a,minimax,11,draw,4 6 2 8 7 1 5 3 0
+heuristic_a,minimax,12,draw,4 8 6 2 5 3 0 1 7
+heuristic_a,minimax,13,draw,4 8 0 6 7 1 3 5 2
+heuristic_a,minimax,14,draw,4 6 2 8 7 1 0 3 5
+heuristic_a,minimax,15,draw,5 4 2 8 0 1 7 3 6
+heuristic_a,minimax,16,draw,4 2 6 0 1 7 8 3 5
+heuristic_a,minimax,17,draw,4 8 2 6 7 1 0 5 3
+heuristic_a,minimax,18,draw,4 0 2 6 3 5 8 1 7
+heuristic_a,minimax,19,draw,4 2 8 0 1 7 6 5 3
+heuristic_b,random,0,X_wins,4 3 7 0 1
+heuristic_b,random,1,X_wins,4 1 3 6 5
+heuristic_b,random,2,X_wins,4 8 5 7 3
+heuristic_b,random,3,X_wins,4 8 1 0 7
+heuristic_b,random,4,X_wins,4 3 1 6 7
+heuristic_b,random,5,X_wins,4 8 7 5 1
+heuristic_b,random,6,X_wins,4 1 5 6 3
+heuristic_b,random,7,X_wins,4 6 5 8 3
+heuristic_b,random,8,X_wins,4 7 1 2 5 8 3
+heuristic_b,random,9,X_wins,4 1 3 8 5
+heuristic_b,random,10,X_wins,4 7 5 6 3
+heuristic_b,random,11,X_wins,4 3 5 7 1 0 6 8 2
+heuristic_b,random,12,X_wins,4 6 3 8 5
+heuristic_b,random,13,X_wins,4 8 5 0 3
+heuristic_b,random,14,X_wins,4 3 1 8 7
+heuristic_b,random,15,X_wins,4 8 1 3 7
+heuristic_b,random,16,X_wins,4 8 1 5 7
+heuristic_b,random,17,X_wins,4 3 7 5 1
+heuristic_b,random,18,X_wins,4 8 1 2 7
+heuristic_b,random,19,draw,4 7 5 3 1 0 6 2 8
+heuristic_b,heuristic_a,0,draw,4 0 3 5 7 1 2 6 8
+heuristic_b,heuristic_a,1,draw,4 0 1 7 5 3 6 2 8
+heuristic_b,heuristic_a,2,X_wins,4 8 7 1 3 5 2 0 6
+heuristic_b,heuristic_a,3,draw,4 0 5 3 6 2 1 7 8
+heuristic_b,heuristic_a,4,X_wins,4 2 7 1 0 3 8
+heuristic_b,heuristic_a,5,draw,4 2 7 1 0 8 5 3 6
+heuristic_b,heuristic_a,6,draw,4 8 3 5 2 6 7 1 0
+heuristic_b,heuristic_a,7,draw,4 2 5 3 1 7 0 8 6
+heuristic_b,heuristic_a,8,draw,4 0 5 3 6 2 1 7 8
+heuristic_b,heuristic_a,9,draw,4 0 7 1 2 6 3 5 8
+heuristic_b,heuristic_a,10,draw,4 0 7 1 2 6 3 5 8
+heuristic_b,heuristic_a,11,draw,4 0 1 7 3 5 2 6 8
+heuristic_b,heuristic_a,12,draw,4 8 5 3 0 6 7 1 2
+heuristic_b,heuristic_a,13,draw,4 0 1 7 3 5 8 2 6
+heuristic_b,heuristic_a,14,draw,4 6 3 5 7 1 0 8 2
+heuristic_b,heuristic_a,15,O_wins,8 4 7 6 0 2
+heuristic_b,heuristic_a,16,draw,4 0 1 7 5 3 6 2 8
+heuristic_b,heuristic_a,17,draw,4 8 3 5 2 6 7 1 0
+heuristic_b,heuristic_a,18,X_wins,0 4 5 2 6 3 7 1 8
+heuristic_b,heuristic_a,19,draw,4 2 1 7 5 3 8 0 6
+heuristic_b,heuristic_b,0,O_wins,4 1 3 5 7 2 8 0
+heuristic_b,heuristic_b,1,draw,4 7 5 3 1 0 6 2 8
+heuristic_b,heuristic_b,2,draw,4 5 3 1 2 6 7 0 8
+heuristic_b,heuristic_b,3,draw,4 5 1 7 3 0 6 2 8
+heuristic_b,heuristic_b,4,draw,4 3 1 7 5 8 6 2 0
+heuristic_b,heuristic_b,5,draw,4 3 5 1 7 6 0 8 2
+heuristic_b,heuristic_b,6,O_wins,4 7 5 3 1 6 0 8
+heuristic_b,heuristic_b,7,O_wins,4 1 7 3 5 0 2 6
+heuristic_b,heuristic_b,8,draw,4 7 5 3 1 0 6 2 8
+heuristic_b,heuristic_b,9,draw,4 3 1 7 5 0 6 2 8
+heuristic_b,heuristic_b,10,draw,4 7 3 5 1 0 8 6 2
+heuristic_b,heuristic_b,11,O_wins,4 7 1 3 5 6 0 8
+heuristic_b,heuristic_b,12,draw,4 7 5 3 1 2 8 0 6
+heuristic_b,heuristic_b,13,draw,4 7 3 5 1 0 8 6 2
+heuristic_b,heuristic_b,14,O_wins,4 3 7 1 5 0 6 2
+heuristic_b,heuristic_b,15,draw,4 5 1 7 3 2 8 0 6
+heuristic_b,heuristic_b,16,O_wins,4 3 5 1 7 0 2 6
+heuristic_b,heuristic_b,17,draw,4 7 1 3 5 0 6 2 8
+heuristic_b,heuristic_b,18,draw,4 5 3 7 1 0 2 6 8
+heuristic_b,heuristic_b,19,draw,4 1 7 3 5 2 0 8 6
+heuristic_b,minimax,0,draw,4 2 7 1 0 8 5 3 6
+heuristic_b,minimax,1,draw,4 8 1 7 6 2 5 3 0
+heuristic_b,minimax,2,draw,4 8 3 5 2 6 7 1 0
+heuristic_b,minimax,3,X_wins,4 6 7 5 1
+heuristic_b,minimax,4,draw,4 2 5 3 1 7 6 8 0
+heuristic_b,minimax,5,draw,4 8 7 1 3 5 2 6 0
+heuristic_b,minimax,6,draw,4 6 1 7 8 0 3 5 2
+heuristic_b,minimax,7,draw,4 2 3 5 8 0 1 7 6
+heuristic_b,minimax,8,O_wins,4 0 5 3 1 6
+heuristic_b,minimax,9,draw,4 6 5 3 0 8 7 1 2
+heuristic_b,minimax,10,draw,6 4 1 0 8 7 3 5 2
+heuristic_b,minimax,11,draw,4 6 3 5 7 1 8 0 2
+heuristic_b,minimax,12,draw,4 8 3 5 2 6 7 1 0
+heuristic_b,minimax,13,X_wins,4 0 1 7 3 8 5
+heuristic_b,minimax,14,draw,4 2 7 1 0 8 5 3 6
+heuristic_b,minimax,15,draw,4 8 7 1 3 5 2 6 0
+heuristic_b,minimax,16,draw,4 0 3 5 7 1 2 6 8
+heuristic_b,minimax,17,draw,4 6 7 1 3 5 8 0 2
+heuristic_b,minimax,18,draw,4 6 1 7 8 0 3 5 2
+heuristic_b,minimax,19,X_wins,4 8 5 3 1 2 7
+minimax,random,0,X_wins,6 1 0 5 8 3 4
+minimax,random,1,X_wins,6 2 8 3 4 7 0
+minimax,random,2,X_wins,4 1 8 0 2 6 5
+minimax,random,3,X_wins,2 5 1 4 0
+minimax,random,4,X_wins,7 3 6 0 4 1 8
+minimax,random,5,X_wins,4 6 3 8 7 5 1
+minimax,random,6,X_wins,0 8 6 2 3
+minimax,random,7,X_wins,4 2 5 8 3
+minimax,random,8,X_wins,6 2 8 1 0 5 7
+minimax,random,9,X_wins,1 4 3 5 0 2 6
+minimax,random,10,X_wins,0 6 2 5 3 7 1
+minimax,random,11,X_wins,1 4 2 5 0
+minimax,random,12,X_wins,5 3 6 2 1 0 7 4 8
+minimax,random,13,X_wins,4 1 5 2 3
+minimax,random,14,X_wins,6 8 3 0 4 5 2
+minimax,random,15,X_wins,4 1 8 5 2 7 3 6 0
+minimax,random,16,X_wins,1 3 0 2 4 5 7
+minimax,random,17,X_wins,8 1 4 3 7 6 0
+minimax,random,18,X_wins,6 5 4 7 8 2 0
+minimax,random,19,X_wins,1 5 4 7 2 3 6
+minimax,heuristic_a,0,draw,0 4 5 8 7 2 6 3 1
+minimax,heuristic_a,1,draw,8 4 2 5 3 6 0 1 7
+minimax,heuristic_a,2,X_wins,3 4 8 2 6 0 7
+minimax,heuristic_a,3,draw,4 8 0 2 5 3 1 7 6
+minimax,heuristic_a,4,draw,0 4 2 1 7 6 5 8 3
+minimax,heuristic_a,5,draw,6 4 3 0 8 7 1 2 5
+minimax,heuristic_a,6,draw,0 4 6 3 5 8 2 1 7
+minimax,heuristic_a,7,draw,1 2 4 7 3 5 8 0 6
+minimax,heuristic_a,8,draw,4 6 3 5 2 0 7 1 8
+minimax,heuristic_a,9,draw,4 2 0 8 5 3 6 1 7
+minimax,heuristic_a,10,X_wins,1 4 5 6 2 0 8
+minimax,heuristic_a,11,X_wins,5 4 1 7 2 8 0
+minimax,heuristic_a,12,draw,1 4 5 2 6 0 8 7 3
+minimax,heuristic_a,13,draw,3 4 6 0 8 7 1 2 5
+minimax,heuristic_a,14,draw,5 4 2 8 0 1 7 6 3
+minimax,heuristic_a,15,X_wins,8 4 0 2 6 7 3
+minimax,heuristic_a,16,draw,0 4 6 3 5 2 1 8 7
+minimax,heuristic_a,17,X_wins,2 8 0 1 6 4 3
+minimax,heuristic_a,18,X_wins,3 4 1 8 0 6 2
+minimax,heuristic_a,19,X_wins,8 4 0 2 6 3 7
+minimax,heuristic_b,0,O_wins,6 4 3 0 8 7 5 1
+minimax,heuristic_b,1,X_wins,4 5 0 8 2 1 6
+minimax,heuristic_b,2,O_wins,3 4 6 0 2 8
+minimax,heuristic_b,3,X_wins,7 5 4 1 6 8 2
+minimax,heuristic_b,4,X_wins,3 4 8 5 6 7 0
+minimax,heuristic_b,5,draw,5 4 2 8 0 1 7 3 6
+minimax,heuristic_b,6,X_wins,4 5 0 8 2 6 1
+minimax,heuristic_b,7,draw,0 4 8 5 3 6 2 1 7
+minimax,heuristic_b,8,X_wins,6 4 2 0 8 7 5
+minimax,heuristic_b,9,X_wins,8 4 1 7 2 0 5
+minimax,heuristic_b,10,draw,0 4 1 2 6 3 5 7 8
+minimax,heuristic_b,11,draw,2 4 5 8 0 1 7 3 6
+minimax,heuristic_b,12,X_wins,0 4 6 3 5 7 1 8 2
+minimax,heuristic_b,13,draw,8 4 7 6 2 5 3 1 0
+minimax,heuristic_b,14,X_wins,7 4 0 3 5 1 8 2 6
+minimax,heuristic_b,15,draw,0 4 2 1 7 3 5 8 6
+minimax,heuristic_b,16,X_wins,3 4 7 1 6 8 0
+minimax,heuristic_b,17,draw,2 4 5 8 0 1 7 3 6
+minimax,heuristic_b,18,O_wins,5 4 0 7 1 2 8 6
+minimax,heuristic_b,19,O_wins,2 4 1 0 8 5 6 3
+minimax,minimax,0,draw,7 6 3 5 4 1 0 8 2
+minimax,minimax,1,draw,1 4 2 0 8 5 3 6 7
+minimax,minimax,2,draw,0 4 5 2 6 3 7 8 1
+minimax,minimax,3,draw,4 0 5 3 6 2 1 7 8
+minimax,minimax,4,draw,5 2 0 3 7 4 6 8 1
+minimax,minimax,5,draw,6 4 8 7 1 0 2 5 3
+minimax,minimax,6,X_wins,6 4 0 5 3
+minimax,minimax,7,X_wins,0 4 8 6 2 1 5
+minimax,minimax,8,draw,0 4 3 6 2 1 7 8 5
+minimax,minimax,9,draw,6 4 8 7 1 3 5 2 0
+minimax,minimax,10,draw,2 4 5 8 0 1 7 6 3
+minimax,minimax,11,draw,6 4 2 5 3 0 8 7 1
+minimax,minimax,12,draw,6 4 0 3 5 8 1 2 7
+minimax,minimax,13,draw,4 8 1 7 6 2 5 3 0
+minimax,minimax,14,draw,6 4 2 1 7 8 0 3 5
+minimax,minimax,15,O_wins,7 4 3 0 2 8
+minimax,minimax,16,draw,5 4 6 8 0 3 1 2 7
+minimax,minimax,17,draw,7 4 8 6 2 5 3 1 0
+minimax,minimax,18,draw,5 4 7 6 2 8 0 1 3
+minimax,minimax,19,draw,8 4 3 1 7 6 2 5 0

@@ -1,0 +1,21 @@
+x_player,o_player,game_id,result,moves
+minimax,minimax,0,O_wins,1 0 2 6 5 8 4 3
+minimax,minimax,1,draw,4 0 1 7 5 3 6 2 8
+minimax,minimax,2,X_wins,6 4 2 0 8 3 7
+minimax,minimax,3,draw,0 4 8 5 3 6 2 1 7
+minimax,minimax,4,draw,5 2 0 3 1 7 6 8 4
+minimax,minimax,5,draw,5 8 6 4 0 3 1 2 7
+minimax,minimax,6,draw,8 4 2 5 3 7 1 0 6
+minimax,minimax,7,draw,2 4 3 1 7 8 0 6 5
+minimax,minimax,8,draw,0 4 3 6 2 1 7 8 5
+minimax,minimax,9,draw,4 0 3 5 2 6 8 1 7
+minimax,minimax,10,draw,0 4 3 6 2 1 7 5 8
+minimax,minimax,11,draw,8 4 6 7 1 3 5 2 0
+minimax,minimax,12,draw,0 4 7 3 5 2 6 8 1
+minimax,minimax,13,draw,3 4 8 1 7 6 2 5 0
+minimax,minimax,14,draw,1 4 8 5 3 6 2 0 7
+minimax,minimax,15,draw,4 2 7 1 0 8 5 3 6
+minimax,minimax,16,draw,4 0 3 5 7 1 2 6 8
+minimax,minimax,17,draw,5 4 8 2 6 7 1 3 0
+minimax,minimax,18,draw,4 8 2 6 7 1 3 5 0
+minimax,minimax,19,O_wins,8 4 0 1 2 7

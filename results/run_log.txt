@@ -1,0 +1,170 @@
+=== Environment ===
+2026-12-03T21:29:13Z
+Thu Dec  3 21:29:13 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   42C    P0             26W /   70W |       0MiB /  15360MiB |      5%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+=== Build ===
+rm -rf bin
+nvcc -std=c++14 -O3 -arch=native -Isrc -lineinfo src/main.cc src/options.cc src/cpu_tournament.cc src/report.cc src/gpu_tournament.cu -o bin/ttt_tournament
+src/gpu_tournament.cu: In function ‘std::string ttt::DescribeGpu()’:
+src/gpu_tournament.cu:52:38: warning: ‘ (compute capability ’ directive output may be truncated writing 21 bytes into a region of size between 1 and 256 [-Wformat-truncation=]
+   52 |   std::snprintf(buffer, sizeof(buffer),
+      |                                      ^~                                               
+In function ‘int snprintf(char*, size_t, const char*, ...)’,
+    inlined from ‘std::string ttt::DescribeGpu()’ at src/gpu_tournament.cu:52:14:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:54:32: note: ‘__builtin___snprintf_chk’ output between 42 and 636 bytes into a destination of size 256
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |        ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                                                  
+
+=== Run 1: all 16 pairings, 1000000 games each ===
+GPU: Tesla T4 (compute capability 7.5, 40 SMs, 14.6 GiB)
+Matchups: 16, epsilon: 0.050, seed: 12345, block size: 256
+[ 1/16] random       vs random       done
+[ 2/16] random       vs heuristic_a  done
+[ 3/16] random       vs heuristic_b  done
+[ 4/16] random       vs minimax      done
+[ 5/16] heuristic_a  vs random       done
+[ 6/16] heuristic_a  vs heuristic_a  done
+[ 7/16] heuristic_a  vs heuristic_b  done
+[ 8/16] heuristic_a  vs minimax      done
+[ 9/16] heuristic_b  vs random       done
+[10/16] heuristic_b  vs heuristic_a  done
+[11/16] heuristic_b  vs heuristic_b  done
+[12/16] heuristic_b  vs minimax      done
+[13/16] minimax      vs random       done
+[14/16] minimax      vs heuristic_a  done
+[15/16] minimax      vs heuristic_b  done
+[16/16] minimax      vs minimax      done
+
+X player     O player          games  X win%  O win%   draw%     GPU ms  GPU games/s   speedup  check CPU games/s
+random       random          1000000   58.53   28.79   12.69       1.40    716086178    329.3x     OK    2174729
+random       heuristic_a     1000000    3.00   82.54   14.46       3.45    290133606    227.7x     OK    1274216
+random       heuristic_b     1000000    6.50   76.67   16.83       3.48    287116063    208.3x     OK    1378395
+random       minimax         1000000    2.99   75.05   21.96   17261.36        57933      5.9x     OK       9837
+heuristic_a  random          1000000   95.11    0.54    4.35       1.63    614057486    408.4x     OK    1503709
+heuristic_a  heuristic_a     1000000    9.56    4.27   86.18       2.66    375600961    432.8x     OK     867748
+heuristic_a  heuristic_b     1000000   68.42    3.35   28.23       2.66    375600961    395.9x     OK     948764
+heuristic_a  minimax         1000000    9.22    4.58   86.20    5457.60       183231     35.9x     OK       5102
+heuristic_b  random          1000000   90.82    2.01    7.17       1.64    607917501    640.3x     OK     949457
+heuristic_b  heuristic_a     1000000   10.01    5.66   84.33       2.68    373611673    694.2x     OK     538185
+heuristic_b  heuristic_b     1000000    8.52   23.18   68.29       2.64    378512584    660.6x     OK     572962
+heuristic_b  minimax         1000000   10.68    5.03   84.30    6204.27       161179     22.5x     OK       7158
+minimax      random          1000000   95.06    1.15    3.79   20147.62        49634     30.8x     OK       1609
+minimax      heuristic_a     1000000   25.28    5.58   69.13   16685.42        59933     25.7x     OK       2328
+minimax      heuristic_b     1000000   45.72    5.30   48.98   16087.61        62160     27.0x     OK       2304
+minimax      minimax         1000000   10.08    5.05   84.88   37670.77        26546     15.0x     OK       1773
+
+Total games played: 16000000
+Wrote results/matchup_summary.csv and results/sample_games.csv
+GPU vs CPU verification: ALL MATCHES OK
+
+=== Run 2: perfect play (epsilon = 0), matchups from config file ===
+GPU: Tesla T4 (compute capability 7.5, 40 SMs, 14.6 GiB)
+Matchups: 6, epsilon: 0.000, seed: 12345, block size: 256
+[ 1/6] minimax      vs minimax      done
+[ 2/6] minimax      vs random       done
+[ 3/6] random       vs minimax      done
+[ 4/6] minimax      vs heuristic_a  done
+[ 5/6] heuristic_b  vs minimax      done
+[ 6/6] heuristic_a  vs heuristic_b  done
+
+X player     O player          games  X win%  O win%   draw%     GPU ms  GPU games/s   speedup  check CPU games/s
+minimax      minimax          500000    0.00    0.00  100.00   18438.36        27117     17.2x     OK       1574
+minimax      random           500000   96.82    0.00    3.18    9612.58        52015     32.5x     OK       1602
+random       minimax          500000    0.00   77.74   22.26    8829.53        56628      6.1x     OK       9295
+minimax      heuristic_a      500000   19.26    0.00   80.74    7508.93        66587     31.1x     OK       2144
+heuristic_b  minimax          500000    0.00    0.00  100.00    2218.94       225332     32.5x     OK       6930
+heuristic_a  heuristic_b      500000   74.95    0.00   25.05       1.34    372876109    400.9x     OK     930201
+
+Total games played: 3000000
+Wrote results/perfect_play/matchup_summary.csv and results/perfect_play/sample_games.csv
+GPU vs CPU verification: ALL MATCHES OK
+
+=== Run 3: block size sweep (minimax vs minimax) ===
+--- block size 32 ---
+minimax      minimax          200000   10.00    5.01   84.99    4980.68        40155     30.1x     OK       1333
+--- block size 64 ---
+minimax      minimax          200000   10.00    5.01   84.99    7865.24        25428     13.7x     OK       1861
+--- block size 128 ---
+minimax      minimax          200000   10.00    5.01   84.99    7781.48        25702     14.5x     OK       1775
+--- block size 256 ---
+minimax      minimax          200000   10.00    5.01   84.99    7548.56        26495     14.2x     OK       1862
+--- block size 512 ---
+minimax      minimax          200000   10.00    5.01   84.99    7290.89        27432     15.6x     OK       1756
+--- block size 1024 ---
+minimax      minimax          200000   10.00    5.01   84.99    7818.44        25581     20.1x     OK       1275
+
+=== Demo game ===
+GPU: Tesla T4 (compute capability 7.5, 40 SMs, 14.6 GiB)
+minimax (X) vs heuristic_b (O), played on the GPU
+Empty board:
+
+Move 1: X plays square 1
+. X . 
+. . . 
+. . . 
+
+Move 2: O plays square 4
+. X . 
+. O . 
+. . . 
+
+Move 3: X plays square 0
+X X . 
+. O . 
+. . . 
+
+Move 4: O plays square 2
+X X O 
+. O . 
+. . . 
+
+Move 5: X plays square 6
+X X O 
+. O . 
+X . . 
+
+Move 6: O plays square 3
+X X O 
+O O . 
+X . . 
+
+Move 7: X plays square 5
+X X O 
+O O X 
+X . . 
+
+Move 8: O plays square 7
+X X O 
+O O X 
+X O . 
+
+Move 9: X plays square 8
+X X O 
+O O X 
+X O X 
+
+Result: draw
