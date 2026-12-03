@@ -1,0 +1,7 @@
+x_player,o_player,games
+minimax,minimax,500000
+minimax,random,500000
+random,minimax,500000
+minimax,heuristic_a,500000
+heuristic_b,minimax,500000
+heuristic_a,heuristic_b,500000
