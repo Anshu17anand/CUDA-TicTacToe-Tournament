@@ -27,6 +27,19 @@ using ttt::MatchupResult;
 using ttt::MatchupSpec;
 using ttt::Options;
 
+// Creates `path` and any missing parent directories (like `mkdir -p`).
+bool MakeDirectories(const std::string& path) {
+  std::string partial;
+  for (size_t i = 0; i <= path.size(); ++i) {
+    const bool at_separator =
+        i == path.size() || path[i] == '/' || path[i] == '\\';
+    if (at_separator && !partial.empty()) TTT_MKDIR(partial.c_str());
+    if (i < path.size()) partial += path[i];
+  }
+  struct stat info;
+  return stat(path.c_str(), &info) == 0;
+}
+
 int RunDemo(const Options& options, bool have_gpu) {
   MatchupSpec spec;
   if (!ttt::ParsePlayer(options.demo_x, &spec.type_x) ||
@@ -157,7 +170,11 @@ int main(int argc, char** argv) {
 
   ttt::PrintSummaryTable(results, have_gpu);
 
-  TTT_MKDIR(options.output_dir.c_str());
+  if (!MakeDirectories(options.output_dir)) {
+    std::fprintf(stderr, "Error: cannot create output directory %s\n",
+                 options.output_dir.c_str());
+    return EXIT_FAILURE;
+  }
   const std::string summary_path = options.output_dir + "/matchup_summary.csv";
   const std::string samples_path = options.output_dir + "/sample_games.csv";
   if (!ttt::WriteSummaryCsv(summary_path, results, have_gpu) ||

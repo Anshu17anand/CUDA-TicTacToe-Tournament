@@ -10,6 +10,7 @@ GAMES="${1:-1000000}"
 OUT="results"
 mkdir -p "${OUT}"
 
+STATUS=0
 {
   echo "=== Environment ==="
   date -u +"%Y-%m-%dT%H:%M:%SZ"
@@ -43,8 +44,10 @@ mkdir -p "${OUT}"
   echo
   echo "=== Demo game ==="
   ./bin/ttt_tournament --demo --x minimax --o heuristic_b
-} 2>&1 | tee "${OUT}/run_log.txt"
+} 2>&1 | tee "${OUT}/run_log.txt" || STATUS=$?
 
+# Plot whatever was produced, even if a step above failed.
 if command -v python3 >/dev/null 2>&1; then
   python3 python/plot_results.py "${OUT}" || echo "plotting skipped"
 fi
+exit "${STATUS}"
